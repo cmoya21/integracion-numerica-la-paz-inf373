@@ -1,6 +1,6 @@
 # Integración numérica en La Paz
 
-INF 373 · Métodos Numéricos. Ejercicios 19 y 23 de la pareja A de la guía.
+INF 373 · Métodos Numéricos. Trabajo individual de Carlos Angel Moya Choque. Ejercicios 19 y 23 de la guía.
 
 Abra `index.html` en un navegador. También puede servir la carpeta con `python -m http.server 8000` y abrir http://localhost:8000. Funciona sin bibliotecas externas.
 
