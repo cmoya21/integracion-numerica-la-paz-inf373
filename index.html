@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Integración numérica · INF 373</title><link href="estilo.css" rel="stylesheet"><script defer src="integracion.js"></script><script defer src="interfaz.js"></script></head>
+<body><header><span>UMSA · Informática</span><span>INF 373 / Métodos Numéricos</span></header>
+<main><h1>Integración numérica</h1><p class="intro">Estima una distancia o un caudal a partir del área bajo una curva.</p>
+<form id="controles"><div><label for="caso">Problema</label><select id="caso"><option value="auto">19 · Distancia de un vehículo</option><option value="agua">23 · Caudal de una tubería</option><option value="prueba">Verificación · f(x) = x²</option><option value="libre">Datos propios · pares x, y</option></select></div>
+<div><label for="metodo">Método</label><select id="metodo"></select></div>
+<div id="modoTabla"><label for="datos">Pares de datos · uno por fila</label><textarea id="datos" rows="5" spellcheck="false"></textarea></div>
+<div id="modoFuncion" hidden><label for="funcion">Función integrada</label><output id="funcion"></output><div class="malla"><label>Desde a<input id="a" type="number" step="any"></label><label>Hasta b<input id="b" type="number" step="any"></label><label>Intervalos n<input id="n" type="number" min="1" max="2000"></label></div></div>
+<button type="submit">Calcular integral</button></form>
+<p id="aviso" role="alert"></p><article id="salida"><div class="panel"><div><div class="label" id="magnitud"></div><output id="total"></output><p id="detalle"></p><p id="contexto"></p></div><figure><svg id="grafica" viewBox="0 0 480 196" role="img" aria-label="Curva de los datos y área hasta el eje horizontal"></svg><figcaption id="pie"></figcaption></figure></div>
+<h2>Comparación de métodos</h2><div class="scroll"><table><thead><tr><th>Método</th><th>Integral</th><th>Error absoluto</th><th>Error (%)</th></tr></thead><tbody id="comparacion"></tbody></table></div>
+<details open><summary>Pesos y aportes por nodo</summary><p id="nota"></p><div class="scroll nodos"><table><thead><tr><th>i</th><th id="colx">x</th><th id="coly">f(x)</th><th>Factor cᵢ</th><th>h · cᵢ · fᵢ</th></tr></thead><tbody id="filas"></tbody></table></div></details></article></main><footer>Datos didácticos de la guía de integración · La Paz, Bolivia</footer></body></html>
